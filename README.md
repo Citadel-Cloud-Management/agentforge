@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![GitHub release](https://img.shields.io/github/v/release/kogunlowo123/agentforge)
+
 # AgentForge — AI Agent Engineering Curriculum
 
 A hands-on curriculum covering all **8 enterprise AI agent categories** across AWS, Azure, and Google Cloud — with real exercises, deployment scripts, and production-grade patterns.
