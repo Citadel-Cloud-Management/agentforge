@@ -8,22 +8,22 @@ A hands-on curriculum covering all **8 enterprise AI agent categories** across A
 
 ## Curriculum Portal
 
-**[Launch AgentForge Portal](https://kogunlowo123.github.io/agentforge-portal/)**
+**[Launch AgentForge Portal](https://citadel-cloud-management.github.io/agentforge-portal/)**
 
-**[Architecture Diagrams](https://kogunlowo123.github.io/agentforge-portal/diagrams/)**
+**[Architecture Diagrams](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/)**
 
 ## Agent Categories
 
 | # | Category | Lab Repository | Architecture Diagram |
 |---|----------|---------------|---------------------|
-| 01 | Conversational & Copilot Assistants | [agentforge-01-conversational-copilot](https://github.com/kogunlowo123/agentforge-01-conversational-copilot) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/01-conversational-copilot-assistants.html) |
-| 02 | Autonomous Task Agents | [agentforge-02-autonomous-task](https://github.com/kogunlowo123/agentforge-02-autonomous-task) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/02-autonomous-task-agents.html) |
-| 03 | Developer & DevOps Agents | [agentforge-03-developer-devops](https://github.com/kogunlowo123/agentforge-03-developer-devops) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/03-developer-devops-agents.html) |
-| 04 | Data & Analytics Agents | [agentforge-04-data-analytics](https://github.com/kogunlowo123/agentforge-04-data-analytics) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/04-data-analytics-agents.html) |
-| 05 | Security & Governance Agents | [agentforge-05-security-governance](https://github.com/kogunlowo123/agentforge-05-security-governance) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/05-security-governance-agents.html) |
-| 06 | Industry-Specific Agents | [agentforge-06-industry-specific](https://github.com/kogunlowo123/agentforge-06-industry-specific) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/06-industry-specific-agents.html) |
-| 07 | Infrastructure & Orchestration Agents | [agentforge-07-infrastructure-orchestration](https://github.com/kogunlowo123/agentforge-07-infrastructure-orchestration) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/07-infrastructure-orchestration-agents.html) |
-| 08 | Cross-Cloud & Agnostic Patterns | [agentforge-08-cross-cloud-agnostic](https://github.com/kogunlowo123/agentforge-08-cross-cloud-agnostic) | [Diagram](https://kogunlowo123.github.io/agentforge-portal/diagrams/08-cross-cloud-agnostic-patterns.html) |
+| 01 | Conversational & Copilot Assistants | [agentforge-01-conversational-copilot](https://github.com/kogunlowo123/agentforge-01-conversational-copilot) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/01-conversational-copilot-assistants.html) |
+| 02 | Autonomous Task Agents | [agentforge-02-autonomous-task](https://github.com/kogunlowo123/agentforge-02-autonomous-task) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/02-autonomous-task-agents.html) |
+| 03 | Developer & DevOps Agents | [agentforge-03-developer-devops](https://github.com/kogunlowo123/agentforge-03-developer-devops) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/03-developer-devops-agents.html) |
+| 04 | Data & Analytics Agents | [agentforge-04-data-analytics](https://github.com/kogunlowo123/agentforge-04-data-analytics) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/04-data-analytics-agents.html) |
+| 05 | Security & Governance Agents | [agentforge-05-security-governance](https://github.com/kogunlowo123/agentforge-05-security-governance) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/05-security-governance-agents.html) |
+| 06 | Industry-Specific Agents | [agentforge-06-industry-specific](https://github.com/kogunlowo123/agentforge-06-industry-specific) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/06-industry-specific-agents.html) |
+| 07 | Infrastructure & Orchestration Agents | [agentforge-07-infrastructure-orchestration](https://github.com/kogunlowo123/agentforge-07-infrastructure-orchestration) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/07-infrastructure-orchestration-agents.html) |
+| 08 | Cross-Cloud & Agnostic Patterns | [agentforge-08-cross-cloud-agnostic](https://github.com/kogunlowo123/agentforge-08-cross-cloud-agnostic) | [Diagram](https://citadel-cloud-management.github.io/agentforge-portal/diagrams/08-cross-cloud-agnostic-patterns.html) |
 
 ## Architecture
 
@@ -49,7 +49,7 @@ Each category covers:
 git clone https://github.com/kogunlowo123/agentforge-01-conversational-copilot.git
 
 # Or explore the full portal
-open https://kogunlowo123.github.io/agentforge-portal/
+open https://citadel-cloud-management.github.io/agentforge-portal/
 ```
 
 ## Related Projects
