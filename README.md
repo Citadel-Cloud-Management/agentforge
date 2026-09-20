@@ -67,3 +67,16 @@ open https://kogunlowo123.github.io/agentforge-portal/
 ## License
 
 MIT
+
+<!-- project-structure -->
+## Project structure
+
+```text
+├── .editorconfig
+├── .gitattributes
+├── CODEOWNERS
+├── CONTRIBUTING.md
+├── LICENSE
+├── README.md
+└── SECURITY.md
+```
